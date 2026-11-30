@@ -3,7 +3,7 @@ SN  SN2017hhz
 z = 0.0392          zcmb = 0.0382          ra= 26.07046         dec= 12.25515 
 Data in the following bands: Bs,  Vs,  Rs,  Is,  
 Fit results (if any):
-   DM = 34.770  +/-  0.109  +/- 0.110 (sys)
-   st = 1.747  +/-  0.087  +/- 0.030 (sys)
-   EBVhost = -0.131  +/-  0.171  +/- 0.060 (sys)
-   Tmax = 58050.741  +/-  1.818  +/- 0.340 (sys)
+   DM = 34.755  +/-  0.114  +/- 0.105 (sys)
+   st = 1.716  +/-  0.091  +/- 0.030 (sys)
+   EBVhost = -0.077  +/-  0.172  +/- 0.060 (sys)
+   Tmax = 58051.060  +/-  1.786  +/- 0.340 (sys)
